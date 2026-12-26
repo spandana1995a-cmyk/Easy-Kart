@@ -1,0 +1,13 @@
+
+Easy-Kart/
+│
+├── index.html
+├── README.md
+├── .gitignore
+│
+├── css/
+│   └── styles.css
+│
+└── js/
+    ├── products.js
+    └── app.js
